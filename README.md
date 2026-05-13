@@ -20,9 +20,8 @@ I'm a **B.Tech Student in Computer Science Engineering** with a specialization i
 - **Adaptive Media Bias Identifier:** Using LLMs and NLP to identify linguistic framing bias in online content.
 
 ### 🌟 Beyond Coding
-- I'm an active member of **Anterix** (Space Club) and the **Generative AI Club** at college.
+- I'm an active member of **Anterix** and the **Generative AI Club** at college.
 - I enjoy reading books by **Sudha Murthy** and exploring the intersection of technology and **Finance**.
-- Big fan of complex storytelling in series like *Dark* and *Mirzapur*.
 
 ### 📫 How to reach me
 - **LinkedIn:** https://www.linkedin.com/in/mineesha-swain-83134b328/
